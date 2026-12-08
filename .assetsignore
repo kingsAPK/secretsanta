@@ -1,0 +1,3 @@
+# Keep Digital Asset Links in the upload. A broader dotfile rule must not hide this folder.
+!/.well-known/
+!/.well-known/**

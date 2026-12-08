@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.apkings.secretsanta",
+      "sha256_cert_fingerprints": [
+        "2E:A5:35:9D:D7:A7:11:1C:D1:22:27:C5:00:69:88:F5:70:D5:68:68:1E:AF:C8:27:8F:59:AA:84:9A:2B:92:CC",
+        "B1:E2:4E:36:AB:6E:3C:63:B2:4B:02:30:AF:AC:63:FC:6A:31:7C:EE:EB:39:57:87:D0:63:AD:4B:F9:32:51:6B"
+      ]
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "Secret Santa: Gift Swap",
+  "short_name": "Secret Santa",
+  "icons": [
+    { "src": "/secretsanta/favicon.ico", "sizes": "48x48", "type": "image/x-icon" },
+    { "src": "/secretsanta/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "display": "standalone",
+  "background_color": "#072649",
+  "theme_color": "#072649"
+}
